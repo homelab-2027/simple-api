@@ -25,7 +25,7 @@ This repo aims to test technologies with a simple implementation of a Python RES
 1. Clone the repository:
 
 ```bash
-git clone https://gitlab.com/homelab-2025/simple-api.git
+git clone https://gitlab.com/homelab-2027/simple-api.git
 cd simple-api
 ```
 
